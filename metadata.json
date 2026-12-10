@@ -1,0 +1,6 @@
+{
+  "name": "Rimline — 篮球专项弹跳与竞技表现训练系统",
+  "description": "面向 181 cm / 77→80 kg 球员的 10 周科学化周期训练与球场表现追踪系统（2026.12.10 – 2027.02.15），涵盖下肢最大力量向弹跳扣篮转化、拉伤离心康复与分级冲刺门控、对抗强化与 6 区投篮效率追踪。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
