@@ -379,7 +379,21 @@ export function SpatialQuickLogDrawer({
             exit={{ opacity: 0 }}
             transition={SPRING_SHEET}
             onClick={() => !saving && onClose()}
-            className="fixed inset-0 bg-black/68 backdrop-blur-md"
+            className="fixed inset-0 bg-black/72 backdrop-blur-2xl"
+          />
+
+          {/* Subtle Deep Tinted Diffuse Cushion Behind Smoked Glass Sheet */}
+          <motion.div
+            aria-hidden="true"
+            initial={{ opacity: 0, scale: 0.85 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.9 }}
+            transition={SPRING_SHEET}
+            className="pointer-events-none fixed bottom-0 sm:bottom-auto left-1/2 -translate-x-1/2 w-[min(92vw,600px)] h-[360px] rounded-full blur-[120px]"
+            style={{
+              background:
+                'radial-gradient(circle at 34% 48%, rgba(56,189,248,0.18) 0%, rgba(124,58,237,0.14) 52%, rgba(0,0,0,0) 78%)',
+            }}
           />
 
           {/* Spatial Frosted Glass Drawer */}
@@ -396,10 +410,14 @@ export function SpatialQuickLogDrawer({
             transition={SPRING_SHEET}
             className="spatial-sheet relative z-10 w-full max-w-xl rounded-t-[32px] sm:rounded-[32px] max-h-[91dvh] flex flex-col overflow-hidden"
           >
-            {/* Subtle Ambient Specular Glow inside sheet top */}
+            {/* Fine Specular Light Catch Across Top Glass Edge */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[380px] h-[180px] rounded-full bg-white/[0.06] blur-3xl"
+              className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[380px] h-[140px] rounded-full bg-gradient-to-r from-sky-400/10 via-white/8 to-violet-400/10 blur-3xl"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent"
             />
 
             {/* Drag Handle & Spatial Header */}
@@ -523,7 +541,7 @@ export function SpatialQuickLogDrawer({
                     className="space-y-5"
                   >
                     {/* Hero Oversized Spatial Weight Readout */}
-                    <div className="rounded-[24px] p-5 bg-white/[0.04] border border-white/[0.14] shadow-[inset_0_1px_0_rgba(255,255,255,0.16)]">
+                    <div className="rounded-[24px] p-5 bg-white/[0.045] backdrop-blur-2xl border border-white/[0.15] shadow-[0_14px_36px_-14px_rgba(0,0,0,0.8),inset_0_1px_0_rgba(255,255,255,0.2)]">
                       <div className="flex items-end justify-between gap-4">
                         <div>
                           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-zinc-400">
@@ -644,7 +662,7 @@ export function SpatialQuickLogDrawer({
                     </div>
 
                     {/* Interactive Set Toggle Strip */}
-                    <div className="rounded-[20px] p-4 bg-white/[0.03] border border-white/[0.11] space-y-3">
+                    <div className="rounded-[20px] p-4 bg-white/[0.035] backdrop-blur-2xl border border-white/[0.13] shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] space-y-3">
                       <div className="flex items-center justify-between">
                         <span className="text-xs font-semibold text-zinc-300">
                           {isZh ? '完成组数打勾' : 'Completed Sets'}
@@ -793,7 +811,7 @@ export function SpatialQuickLogDrawer({
                     className="space-y-4"
                   >
                     {/* Max Touch Height Spatial Hero */}
-                    <div className="rounded-[24px] p-5 bg-white/[0.04] border border-white/[0.14] shadow-[inset_0_1px_0_rgba(255,255,255,0.16)]">
+                    <div className="rounded-[24px] p-5 bg-white/[0.045] backdrop-blur-2xl border border-white/[0.15] shadow-[0_14px_36px_-14px_rgba(0,0,0,0.8),inset_0_1px_0_rgba(255,255,255,0.2)]">
                       <div className="flex items-end justify-between gap-3">
                         <div>
                           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-zinc-400">
@@ -926,7 +944,7 @@ export function SpatialQuickLogDrawer({
                     className="space-y-4"
                   >
                     {/* Readiness & Pain Hero */}
-                    <div className="rounded-[24px] p-5 bg-white/[0.04] border border-white/[0.14] shadow-[inset_0_1px_0_rgba(255,255,255,0.16)]">
+                    <div className="rounded-[24px] p-5 bg-white/[0.045] backdrop-blur-2xl border border-white/[0.15] shadow-[0_14px_36px_-14px_rgba(0,0,0,0.8),inset_0_1px_0_rgba(255,255,255,0.2)]">
                       <div className="flex items-end justify-between gap-4">
                         <div>
                           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-zinc-400">

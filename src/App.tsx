@@ -667,20 +667,27 @@ function RimlineShell() {
 
   return (
     <div className="relative min-h-screen lab-canvas text-zinc-50 flex flex-col overflow-x-clip">
-      {/* Ultra-Slow Spatial Ambient Glow Layer */}
+      {/* Subtle Deep Tinted Spatial Glow Behind Smoked Obsidian Glass */}
       <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
         <div
-          className="spatial-ambient-a absolute -top-40 left-1/2 -translate-x-1/2 w-[720px] h-[440px] rounded-full blur-[130px]"
+          className="spatial-ambient-a absolute -top-40 -left-24 w-[620px] h-[460px] rounded-full blur-[135px]"
           style={{
             background:
-              'radial-gradient(circle, rgba(255,255,255,0.09) 0%, rgba(148,163,184,0.04) 48%, rgba(0,0,0,0) 76%)',
+              'radial-gradient(circle, rgba(56,189,248,0.15) 0%, rgba(30,64,175,0.08) 44%, rgba(0,0,0,0) 74%)',
           }}
         />
         <div
-          className="spatial-ambient-b absolute bottom-10 -right-24 w-[520px] h-[420px] rounded-full blur-[140px]"
+          className="spatial-ambient-b absolute top-[24%] -right-28 w-[580px] h-[480px] rounded-full blur-[140px]"
           style={{
             background:
-              'radial-gradient(circle, rgba(56,189,248,0.07) 0%, rgba(255,255,255,0.03) 50%, rgba(0,0,0,0) 78%)',
+              'radial-gradient(circle, rgba(124,58,237,0.14) 0%, rgba(67,56,202,0.06) 46%, rgba(0,0,0,0) 76%)',
+          }}
+        />
+        <div
+          className="spatial-ambient-c absolute -bottom-32 left-[20%] w-[560px] h-[400px] rounded-full blur-[140px]"
+          style={{
+            background:
+              'radial-gradient(circle, rgba(14,165,233,0.11) 0%, rgba(109,40,217,0.06) 45%, rgba(0,0,0,0) 76%)',
           }}
         />
       </div>
